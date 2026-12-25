@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://topbeachgetaways.com/sitemap.xml
